@@ -24,4 +24,4 @@ The following table summarizes all the attributes belonging to the entity AssetA
 ## Notes
 1. The attribute **asset** must be mapped with an UA Object of Type AASReferenceTyp, e having _asset_ as browsename, in order to have this attribute still containing a Reference. Furthermore, if the AAS Reference as local = true, a new Non-Hierarchical ReferenceType named HasLocalAsset must be used to reference the AssetType instance mapping the Asset. The ReferenceType HasAsset must be removed from the Information Model.
 
-2. Same consideration made for **asset** must be done for **submodel**. The UA Folder Submodels must organizes AASReferenceType instances instead of SubmodelType instances. A new Non-Hierarchical referenceType named HasLocalSubmodel must be defined 
+2. Same consideration made for **asset** must be done for **submodel**. The UA Folder Submodels must organizes AASReferenceType instances instead of SubmodelType instances. A new Non-Hierarchical referenceType named HasLocalSubmodel must be defined in order to reference SubmodelType instances when they are local. The source nodel of HasLocalSubmodel References is the AASType instance.
