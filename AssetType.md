@@ -15,7 +15,7 @@ The following table summarizes all the attributes belonging to the entity AssetT
 | **category** | string | N/A | |
 | **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
 | **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
-| **hasDataSpecification** | [Reference] 0...* | Mapped using EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
+| **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
 | **kind** | Kind | UA Property | _kind_ is of type Kind. An OPC UA Structured DataType has been defined in order to map such a type. |
 | **assetIdentificationModel** | Reference | UA Object of AASReferenceType referenced by HasComponent | ⚠️ A new Non-Hierarchical Reference named HasLocalAssetIdentificationModel SHOULD be defined in the future to refers to local UA Object of SubmodelType. |
 
