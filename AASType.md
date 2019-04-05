@@ -15,7 +15,7 @@ The following table summarizes all the attributes belonging to the entity AssetA
 | **category** | string | N/A | |
 | **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
 | **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
-| **hasDataSpecification** | [Reference] 0...* | Mapped using EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
+| **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
 | **derivedFrom** | Reference | UA Object of AASReferenceType and referenced by IsDerivedFrom | IsDerived from is a new Hierarchical ReferenceType |
 | **asset** | Reference | UA Object of AssetType referenced by HasHasset | ❌  This mapping shall be changed in order to respect CMR-2. More details in the Note below. |
 | **submodel** | [Ref] 0...* | A Folder Submodels organizes instances of SubmodelType | ❌  This mapping shall be changed in order to respect CMR-2. More details in the Note below. |
