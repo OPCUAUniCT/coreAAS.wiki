@@ -4,8 +4,8 @@ This ObjectType represents an Asset entity. The structure of this ObjectType is 
 
 ![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/assettype.jpg)
 
-## AssetAdministrationShell attributes
-The following table summarizes all the attributes belonging to the entity AssetAdministrationShell.
+## AssetType attributes
+The following table summarizes all the attributes belonging to the entity AssetType.
 
 | Attribute (*=mandatory) | Type | OPC UA Mapping | Notes |
 | --------- | ---- | -------------- | ------|
