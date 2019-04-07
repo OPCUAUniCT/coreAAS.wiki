@@ -1,4 +1,4 @@
-# ConceptDictionaryType, ConceptDescriptionType, DataSpecificationType and DataSpecificationIEC61360Type
+# ConceptDictionaryType, ConceptDescriptionType, EmbeddedDataSpecificationType, DataSpecificationType and DataSpecificationIEC61360Type
 
 ![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/concepts.jpg)
 
