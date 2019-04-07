@@ -1,6 +1,4 @@
-# ConceptDictionaryType
-
-This ObjectType represents a ConceptDictionary entity. The structure of this ObjectType is depicted in the following picture:
+# ConceptDictionaryType, ConceptDescriptionType, DataSpecificationType and DataSpecificationIEC61360Type
 
 ![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/concepts.jpg)
 
@@ -16,12 +14,6 @@ The following table summarizes all the attributes belonging to the entity Concep
 | **conceptDescription** | [Reference] 0...* | UA Object of FolderType named *ConceptDescriptions* | |
 
 ## Notes
-
-# SubmodelType
-
-This ObjectType represents a Submodel entity. The structure of this ObjectType is depicted in the following picture:
-
-![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/submodeltype.jpg)
 
 ## ConceptDescription attributes
 The following table summarizes all the attributes belonging to the entity ConceptDescription.
