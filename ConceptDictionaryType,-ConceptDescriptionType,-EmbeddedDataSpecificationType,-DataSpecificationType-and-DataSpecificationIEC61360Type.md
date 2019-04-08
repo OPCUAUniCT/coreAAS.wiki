@@ -30,3 +30,17 @@ The following table summarizes all the attributes belonging to the entity Concep
 | **isCaseOf** | Reference | UA Object of AASReferenceType | |
 
 ## Notes
+
+#EmbeddedDataSpecificationType
+
+HasDataSpecification entities in the AAS metamodel can feature a Data Specification Template. This means that instances of a same entity (or class) can have additional and different attributes, based on the template they are referring. A feature like this is not possible to implement in OPC UA since it requires that Object of the same ObjectTypes feature additional Properties on the basis of another Object (which is the template). A feature like this is possible if implemented in an OPC UA SDK but it's out of the modelling rule of OPC UA.
+The idea here used is based on the XML/JSON serialization of AAS, which declares an object name EmbeddedDataSpecification which wrap two things:
+
+- A reference to the Data Specification template, and
+- An object (whose structure depends on the aforementioned reference) featuring the additional attributes with actual values.
+
+In CoreAAS, EmbeddedDataSpecificationType has been defined for this purpose. Instances of this ObjectType must be defined for HasDataSpecification Entities and referenced by means of HasEmbeddedDataSpecification References.
+
+# DataSpecificationType
+
+This is an abstract ObjectType representing a supertype for all the Data Specification Template 
