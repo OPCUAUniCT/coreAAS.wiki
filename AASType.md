@@ -18,11 +18,8 @@ The following table summarizes all the attributes belonging to the entity AssetA
 | **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
 | **derivedFrom** | Reference | UA Object of AASReferenceType| If the AASReferenceType instance has `local=true`, an IsDerivedFrom Reference can be used to target the UA Object referenced by the AASReferenceType instance. |
 | **asset** | Reference | UA Object of AssetType | If the AASReferenceType instance has `local=true`, an HasAsset Reference can be used to target the UA Object referenced by the AASReferenceType instance. |
-| **submodel** | [Ref] 0...* | A Folder Submodels organizes instances of SubmodelType | ❌  This mapping shall be changed in order to respect CMR-2. More details in the Note below. |
-| **view** | [View] 0...* | **Not Mapped** | ❌ |
+| **submodel** | [Ref] 0...* | A Folder Submodels organizes instances of AASReferenceType | If the AASReferenceType instance has `local=true`, an HasAsset Reference starting by the AASType instance can be used to target the UA Object referenced by the AASReferenceType instance. |
+| **view** | [View] 0...* | A Folder Views organizes instances of ViewType |  |
 | **conceptDictionary** | [ConceptDictionary] 0...* | A Folder ConceptDictionaries organizes instances of ConceptDictionary |
 
 ## Notes
-1. The attribute **asset** must be mapped with an UA Object of Type AASReferenceTyp, e having _asset_ as browsename, in order to have this attribute still containing a Reference. Furthermore, if the AAS Reference as local = true, a new Non-Hierarchical ReferenceType named HasLocalAsset must be used to reference the AssetType instance mapping the Asset. The ReferenceType HasAsset must be removed from the Information Model.
-
-2. Same consideration made for **asset** must be done for **submodel**. The UA Folder Submodels must organizes AASReferenceType instances instead of SubmodelType instances. A new Non-Hierarchical referenceType named HasLocalSubmodel must be defined in order to reference SubmodelType instances when they are local. The source nodel of HasLocalSubmodel References is the AASType instance.
