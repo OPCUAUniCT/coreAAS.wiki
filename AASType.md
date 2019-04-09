@@ -16,8 +16,8 @@ The following table summarizes all the attributes belonging to the entity AssetA
 | **description** | [langString] 0...* | UA Property containing an Array of Localized Text |  |
 | **parent** | Reference | N/A | |
 | **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
-| **derivedFrom** | Reference | UA Object of AASReferenceType|  |
-| **asset** | Reference | UA Object of AssetType referenced by HasHasset | ❌  This mapping shall be changed in order to respect CMR-2. More details in the Note below. |
+| **derivedFrom** | Reference | UA Object of AASReferenceType| If the AASReferenceType instance has `local=true`, an IsDerivedFrom Reference can be used to target the UA Object referenced by the AASReferenceType instance. |
+| **asset** | Reference | UA Object of AssetType | If the AASReferenceType instance has `local=true`, an HasAsset Reference can be used to target the UA Object referenced by the AASReferenceType instance. |
 | **submodel** | [Ref] 0...* | A Folder Submodels organizes instances of SubmodelType | ❌  This mapping shall be changed in order to respect CMR-2. More details in the Note below. |
 | **view** | [View] 0...* | **Not Mapped** | ❌ |
 | **conceptDictionary** | [ConceptDictionary] 0...* | A Folder ConceptDictionaries organizes instances of ConceptDictionary |
