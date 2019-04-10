@@ -46,7 +46,7 @@ In CoreAAS, EmbeddedDataSpecificationType has been defined for this purpose. Ins
 This is an abstract ObjectType representing a supertype for all the Data Specification Template. If a new DataSpecificationTemplate should be defined, then a new subtype of this ObjectType must be created to define the additional properties provided from such a new template. Instances of these subtypes must be inserted as component of an EmbeddedDataSpecificationType instances. 
 All the subtypes od DataSpecificationType must expose an Identification Property, since they must be referenced inside the EmbeddedDataSpecificationType instances.
 
-#DataSpecificationIEC61360Type
+# DataSpecificationIEC61360Type
 
 This ObjectType defines the following UA Properties/Component to represent semantic of AAS Properties inside ConceptDescriptions.
 
