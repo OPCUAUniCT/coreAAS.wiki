@@ -11,10 +11,10 @@ The following table summarizes all the attributes belonging to the entity Submod
 | --------- | ---- | -------------- | ------|
 | **idShort*** | string | UA Property |  |
 | **category** | string | UA Property with Enumeration DataType | |
-| **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
-| **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
+| **description** | [langString] 0...* | UA Property containing an Array of Localized Text |  |
+| **parent** | Reference | UA Object of AASReferenceType | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
 | **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
-| **hasSemantic** | Reference | UA Object of AASReferenceType referenced by HasComponent | Since Submodel Instance can have the semantic defined by a Submodel Type, a Non-Hierarchical ReferenceType named _HasSubmodelSemantic_ shall be used to connect a SubmodelType instance to another one representing its semantic. |
+| **hasSemantic** | Reference | UA Object of AASReferenceType referenced by HasComponent |  |
 | **kind** | Kind | UA Property | _kind_ is of type Kind. An OPC UA Structured DataType has been defined in order to map such a type. |
 | **qualifiers**| [Constraint] 0...* | **Not Mapped** | Maybe it will be included in the future. |
 
@@ -27,11 +27,11 @@ The following table summarizes all the attributes belonging to the entity Proper
 | Attribute (*=mandatory) | Type | OPC UA Mapping | Notes |
 | --------- | ---- | -------------- | ------|
 | **idShort*** | string | UA Property |  |
-| **category** | string | UA Property with Enumeration DataType | |
-| **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
+| **category** | string | UA Property with PropertyCategory DataType | |
+| **description** | [langString] 0...* | UA Property containing an Array of Localized Text |  |
 | **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
 | **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
-| **hasSemantic** | Reference | UA Object of AASReferenceType referenced by HasComponent | Since Submodel Instance can have the semantic defined by a Submodel Type, a Non-Hierarchical ReferenceType named _HasSubmodelSemantic_ shall be used to connect a SubmodelType instance to another one representing its semantic. |
+| **hasSemantic** | Reference | UA Object of AASReferenceType referenced by HasComponent |  |
 | **kind** | Kind | UA Property | _kind_ is of type Kind. An OPC UA Structured DataType has been defined in order to map such a type. |
 | **qualifiers**| [Constraint] 0...* | **Not Mapped** | Maybe it will be included in the future. |
 | **value**| PropertyValueType | UA Property where DataType depends on attribute valueType | |
