@@ -51,17 +51,17 @@ All the subtypes od DataSpecificationType must expose an Identification Property
 This ObjectType defines the following UA Properties/Component to represent semantic of AAS Properties inside ConceptDescriptions.
 
 | UA Property/Component BrowseName (*=mandatory) | UA DataType or ObjectType |
-    -----------------|----------------
-    |**identifier***| String|
-    |**preferredName***| String|
-    |**definition***|String|
-    |**dataType***|String|
-    |**unit**|String|
-    |**unitId**|AASReferenceType|
-    |**iecCategory**|String|
-    |**iecLanguageCode**|String|
-    |**note**|String|
-    |**shortName**|String|
-    |**valueFormat**|String|
-    |**version**|String|
-    |**revision**|String|
+|-----------------|----------------|
+|**identifier***| String|
+|**preferredName***| String|
+|**definition***|String|
+|**dataType***|String|
+|**unit**|String|
+|**unitId**|AASReferenceType|
+|**iecCategory**|String|
+|**iecLanguageCode**|String|
+|**note**|String|
+|**shortName**|String|
+|**valueFormat**|String|
+|**version**|String|
+|**revision**|String|
