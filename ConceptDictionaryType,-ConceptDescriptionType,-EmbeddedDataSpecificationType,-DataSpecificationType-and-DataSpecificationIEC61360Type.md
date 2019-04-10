@@ -9,9 +9,9 @@ The following table summarizes all the attributes belonging to the entity Concep
 | --------- | ---- | -------------- | ------|
 | **idShort** | string | UA Property |  |
 | **category** | string | N/A | |
-| **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
-| **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
-| **conceptDescription** | [Reference] 0...* | UA Object of FolderType named *ConceptDescriptions* | |
+| **description** | [langString] 0...* | UA Property containing an Array of Localized Text |  |
+| **parent** | Reference | UA Object of AASReferenceType | |
+| **conceptDescription** | [Reference] 0...* | UA Object of FolderType named *ConceptDescriptions* | This folder aggregate by means of Organizes References AASReferenceType instances targeting ConceptDescriptions. It is possible using HasConceptDescription References starting from the ConceptDictionaryType Object to connect to ConceptDescriptionType instances.|
 
 ## Notes
 
