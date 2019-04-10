@@ -2,7 +2,7 @@
 
 This ObjectType represents a SubmodelElementCollection entity. The structure of this ObjectType is depicted in the following picture:
 
-![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/submodelcollectiontype.jpg)
+![Prova](https://raw.githubusercontent.com/OPCUAUniCT/coreAAS/master/images/submodelcollection.jpg)
 
 ## SubmodelElementType attributes
 The following table summarizes all the attributes belonging to the entity SubmodelElement.
