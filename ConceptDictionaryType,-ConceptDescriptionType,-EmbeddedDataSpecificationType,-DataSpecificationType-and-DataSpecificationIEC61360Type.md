@@ -24,10 +24,10 @@ The following table summarizes all the attributes belonging to the entity Concep
 | **administration** | AdministrativeInformation | UA Object referred with HasComponent | The ObjectType AdministrativeType maps the type AdministrativeInformation. An ObjectType is used because Administrative information is an HasDataSpecification entity in the AAS metamodel.|
 | **idShort** | string | N/A |  |
 | **category** | string | N/A | |
-| **description** | [langString] 0...* | UA Property containing an Array of Localized Text | ⚠️  Not yet properly implemented in the current version. _description_ contain only a LocalizedText and not an array. |
-| **parent** | Reference | N/A | ⚠️  In the Schema it is a string but in the specification it is a Reference. This in an incongruence.|
+| **description** | [langString] 0...* | UA Property containing an Array of Localized Text |  |
+| **parent** | Reference | N/A | |
 | **hasDataSpecification** | [Reference] 0...* | EmbeddedDataSpecificationType instances referenced by HasEmbeddedDataSpecification | More details about this in the EmbeddeddataSpecificationType instances. |
-| **isCaseOf** | Reference | UA Object of AASReferenceType | |
+| **isCaseOf** | Reference | UA Object of AASReferenceType targeted by means of IsCaseOf Reference | |
 
 ## Notes
 
